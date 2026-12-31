@@ -80,7 +80,7 @@ def discover_github_gateway():
         return base
     try:
         out = subprocess.run(
-            ["sprite-env", "connectors", "find", "github", "--json"],
+            ["sprite-env", "connectors", "find", "github"],
             capture_output=True, text=True, timeout=10,
         )
         if out.returncode == 0 and out.stdout.strip():
